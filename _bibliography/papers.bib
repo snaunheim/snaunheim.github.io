@@ -162,3 +162,18 @@ abbr={EJNMMI Physics},
   keywords = {GAN,GATE,PET,physics-informed,simulation},
   google_scholar_id={4TOpqqG69KYC}
 }
+
+@article{thull_detectorside_2026,
+  title = {Detector-Side Neural Timing Calibration for {{TOF-PET}} from Coincidence Supervision},
+  abbr={PMB},
+  author = {Thull, Julian and Kuhl, Yannick and Meyer, Thore and Henning, Marc and Naunheim, Stephan and Lopes de Paiva, Luis and Nadig, Vanessa and Gundacker, Stefan and Mueller, Florian and Weissler, Bjoern and Schug, David and Schulz, Volkmar},
+  year = 2026,
+  journal = {Physics in Medicine \& Biology},
+  issn = {0031-9155},
+  doi = {10.1088/1361-6560/aec75b},
+  urldate = {2026-12-06},
+  abstract = {Objective: Machine-learning methods can model non-linear event-dependent timing effects in time-of-flight positron emission tomography (TOF-PET), but calibration measurements naturally provide timing supervision only at the coincidence-level rather than for individual detector interactions. We investigate whether coincidence measurements can be used to learn reusable detector-side timing calibration functions without individually labelled interaction times.  Approach: A shared detector-conditioned neural network independently processes each single-event readout and predicts a detector-side timing correction and variance contribution. During training, two detector-side timing estimates are differenced and compared with the geometrically expected time difference obtained from point-source coincidence measurements. We evaluate the method on three heterogeneous PET systems against conventional time-skew and time-walk calibration and matched direct coincidence-level neural models.  Main results: Under a common energy-window setting, the proposed model reduced coincidence timing resolution from 321.7 to 263.0ps, 462.4 to 431.7ps, and 417.0 to 382.0ps relative to charge-based time-walk correction on the three systems. In detector-pair holdout experiments, detector-side models achieved comparable or slightly better timing performance than direct coincidence-level neural models while retaining independently applicable singles-level outputs. The learned calibration generalized to unseen source positions and detector pairs, enabled recombination of independently trained scanner components after scalar timing-reference alignment, provided event-wise coincidence-timing uncertainty stratification in both full-ring systems, and remained compatible with low-precision inference after quantization-aware training.  Significance: Coincidence supervision enables reusable detector-side timing corrections that improve CTR without single-event timing labels. This preserves a singles-level calibration interface while enabling machine-learning-based nonlinear timing correction, modular scanner calibration, and event-specific coincidence-timing uncertainty estimates.},
+  pmid = {43097731},
+  keywords = {coincidence timing resolution,machine learning,positron emission tomography,time-of-flight PET,timing calibration,uncertainty estimation},
+  google_scholar_id={qxL8FJ1GzNcC}
+}
